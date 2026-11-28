@@ -50,7 +50,7 @@ jobs:
           version="${GITHUB_REF_NAME#v}"
 
           dotnet pack \
-            src/Amiasea.Tannin.Operation.Core/Amiasea.Tannin.Data.Operation.csproj \
+            src/Amiasea.Tannin.Operation.Core/Amiasea.Tannin.Operation.Core.csproj \
             --configuration Release \
             --output artifacts/packages \
             -p:PackageVersion="$version"
