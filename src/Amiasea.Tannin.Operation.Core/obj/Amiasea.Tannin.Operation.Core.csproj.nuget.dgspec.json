@@ -787,7 +787,6 @@
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\repos\\amiasea-tannin\\data\\core\\NuGet.Config",
           "C:\\Users\\alfre\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
@@ -796,7 +795,10 @@
           "net11.0"
         ],
         "sources": {
-          "https://api.nuget.org/v3/index.json": {}
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://amiasea-548890973033.d.codeartifact.us-east-1.amazonaws.com/nuget/nuget-enterprise/v3/index.json": {},
+          "https://api.nuget.org/v3/index.json": {},
+          "https://nuget.pkg.github.com/amiasea/index.json": {}
         },
         "frameworks": {
           "net11.0": {
@@ -1205,7 +1207,6 @@
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\repos\\amiasea-tannin\\operation\\core\\NuGet.Config",
           "C:\\Users\\alfre\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
@@ -1214,7 +1215,10 @@
           "net11.0"
         ],
         "sources": {
-          "https://api.nuget.org/v3/index.json": {}
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://amiasea-548890973033.d.codeartifact.us-east-1.amazonaws.com/nuget/nuget-enterprise/v3/index.json": {},
+          "https://api.nuget.org/v3/index.json": {},
+          "https://nuget.pkg.github.com/amiasea/index.json": {}
         },
         "frameworks": {
           "net11.0": {
