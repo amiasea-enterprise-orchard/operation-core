@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "oEwOqFz5I3A=",
+  "dgSpecHash": "gHzJXJI6vUw=",
   "success": true,
   "projectFilePath": "C:\\repos\\amiasea-tannin\\operation\\core\\src\\Amiasea.Tannin.Operation.Core\\Amiasea.Tannin.Operation.Core.csproj",
   "expectedPackageFiles": [
@@ -99,7 +99,9 @@
     "C:\\Users\\alfre\\.nuget\\packages\\system.security.cryptography.pkcs\\10.0.13\\system.security.cryptography.pkcs.10.0.13.nupkg.sha512",
     "C:\\Users\\alfre\\.nuget\\packages\\system.security.cryptography.protecteddata\\9.0.18\\system.security.cryptography.protecteddata.9.0.18.nupkg.sha512",
     "C:\\Users\\alfre\\.nuget\\packages\\system.threading.ratelimiting\\9.0.18\\system.threading.ratelimiting.9.0.18.nupkg.sha512",
-    "C:\\Users\\alfre\\.nuget\\packages\\wolverinefx\\6.64.2\\wolverinefx.6.64.2.nupkg.sha512"
+    "C:\\Users\\alfre\\.nuget\\packages\\wolverinefx\\6.64.2\\wolverinefx.6.64.2.nupkg.sha512",
+    "C:\\Users\\alfre\\.nuget\\packages\\amiasea.tannin.contract.core\\1.0.0\\amiasea.tannin.contract.core.1.0.0.nupkg.sha512",
+    "C:\\Users\\alfre\\.nuget\\packages\\amiasea.tannin.data.common\\1.0.0\\amiasea.tannin.data.common.1.0.0.nupkg.sha512"
   ],
   "logs": [
     {
