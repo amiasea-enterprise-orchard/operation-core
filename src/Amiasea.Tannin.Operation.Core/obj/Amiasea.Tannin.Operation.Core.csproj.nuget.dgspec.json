@@ -18,6 +18,7 @@
         ],
         "configFilePaths": [
           "C:\\repos\\amiasea-tannin\\contract\\core\\NuGet.Config",
+          "C:\\repos\\amiasea-tannin\\NuGet.Config",
           "C:\\Users\\alfre\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
@@ -401,6 +402,7 @@
         ],
         "configFilePaths": [
           "C:\\repos\\amiasea-tannin\\data\\common\\NuGet.Config",
+          "C:\\repos\\amiasea-tannin\\NuGet.Config",
           "C:\\Users\\alfre\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
@@ -787,6 +789,7 @@
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
+          "C:\\repos\\amiasea-tannin\\NuGet.Config",
           "C:\\Users\\alfre\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
@@ -795,11 +798,8 @@
           "net11.0"
         ],
         "sources": {
-          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
-          "https://amiasea-548890973033.d.codeartifact.us-east-1.amazonaws.com/nuget/nuget-enterprise/v3/index.json": {},
           "https://amiasea-548890973033.d.codeartifact.us-east-1.amazonaws.com/nuget/orchard/v3/index.json": {},
-          "https://api.nuget.org/v3/index.json": {},
-          "https://nuget.pkg.github.com/amiasea/index.json": {}
+          "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
           "net11.0": {
@@ -1208,6 +1208,7 @@
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
+          "C:\\repos\\amiasea-tannin\\NuGet.Config",
           "C:\\Users\\alfre\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
@@ -1216,11 +1217,8 @@
           "net11.0"
         ],
         "sources": {
-          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
-          "https://amiasea-548890973033.d.codeartifact.us-east-1.amazonaws.com/nuget/nuget-enterprise/v3/index.json": {},
           "https://amiasea-548890973033.d.codeartifact.us-east-1.amazonaws.com/nuget/orchard/v3/index.json": {},
-          "https://api.nuget.org/v3/index.json": {},
-          "https://nuget.pkg.github.com/amiasea/index.json": {}
+          "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
           "net11.0": {
@@ -1280,10 +1278,6 @@
             "Riok.Mapperly": {
               "target": "Package",
               "version": "[4.3.1, )"
-            },
-            "WolverineFx": {
-              "target": "Package",
-              "version": "[6.64.2, )"
             }
           },
           "imports": [
