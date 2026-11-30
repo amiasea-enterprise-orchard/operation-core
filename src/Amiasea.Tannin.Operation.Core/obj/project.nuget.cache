@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "wInDHnq0OJY=",
+  "dgSpecHash": "8TuHKb3D9Z8=",
   "success": true,
   "projectFilePath": "C:\\repos\\amiasea-tannin\\operation\\core\\src\\Amiasea.Tannin.Operation.Core\\Amiasea.Tannin.Operation.Core.csproj",
   "expectedPackageFiles": [
@@ -59,8 +59,8 @@
     "C:\\Users\\alfre\\.nuget\\packages\\microsoft.entityframeworkcore.relational\\11.0.0\\microsoft.entityframeworkcore.relational.11.0.0.nupkg.sha512",
     "C:\\Users\\alfre\\.nuget\\packages\\microsoft.entityframeworkcore.sqlserver\\11.0.0\\microsoft.entityframeworkcore.sqlserver.11.0.0.nupkg.sha512",
     "C:\\Users\\alfre\\.nuget\\packages\\microsoft.extensions.caching.memory\\11.0.0\\microsoft.extensions.caching.memory.11.0.0.nupkg.sha512",
-    "C:\\Users\\alfre\\.nuget\\packages\\microsoft.extensions.configuration\\10.0.0\\microsoft.extensions.configuration.10.0.0.nupkg.sha512",
-    "C:\\Users\\alfre\\.nuget\\packages\\microsoft.extensions.configuration.binder\\10.0.0\\microsoft.extensions.configuration.binder.10.0.0.nupkg.sha512",
+    "C:\\Users\\alfre\\.nuget\\packages\\microsoft.extensions.configuration\\11.0.0\\microsoft.extensions.configuration.11.0.0.nupkg.sha512",
+    "C:\\Users\\alfre\\.nuget\\packages\\microsoft.extensions.configuration.binder\\11.0.0\\microsoft.extensions.configuration.binder.11.0.0.nupkg.sha512",
     "C:\\Users\\alfre\\.nuget\\packages\\microsoft.extensions.configuration.commandline\\10.0.0\\microsoft.extensions.configuration.commandline.10.0.0.nupkg.sha512",
     "C:\\Users\\alfre\\.nuget\\packages\\microsoft.extensions.configuration.environmentvariables\\10.0.0\\microsoft.extensions.configuration.environmentvariables.10.0.0.nupkg.sha512",
     "C:\\Users\\alfre\\.nuget\\packages\\microsoft.extensions.configuration.fileextensions\\10.0.0\\microsoft.extensions.configuration.fileextensions.10.0.0.nupkg.sha512",
@@ -79,7 +79,7 @@
     "C:\\Users\\alfre\\.nuget\\packages\\microsoft.extensions.logging.eventlog\\10.0.0\\microsoft.extensions.logging.eventlog.10.0.0.nupkg.sha512",
     "C:\\Users\\alfre\\.nuget\\packages\\microsoft.extensions.logging.eventsource\\10.0.0\\microsoft.extensions.logging.eventsource.10.0.0.nupkg.sha512",
     "C:\\Users\\alfre\\.nuget\\packages\\microsoft.extensions.objectpool\\11.0.0\\microsoft.extensions.objectpool.11.0.0.nupkg.sha512",
-    "C:\\Users\\alfre\\.nuget\\packages\\microsoft.extensions.options.configurationextensions\\10.0.0\\microsoft.extensions.options.configurationextensions.10.0.0.nupkg.sha512",
+    "C:\\Users\\alfre\\.nuget\\packages\\microsoft.extensions.options.configurationextensions\\11.0.0\\microsoft.extensions.options.configurationextensions.11.0.0.nupkg.sha512",
     "C:\\Users\\alfre\\.nuget\\packages\\microsoft.identitymodel.abstractions\\8.16.0\\microsoft.identitymodel.abstractions.8.16.0.nupkg.sha512",
     "C:\\Users\\alfre\\.nuget\\packages\\microsoft.identitymodel.jsonwebtokens\\8.16.0\\microsoft.identitymodel.jsonwebtokens.8.16.0.nupkg.sha512",
     "C:\\Users\\alfre\\.nuget\\packages\\microsoft.identitymodel.logging\\8.16.0\\microsoft.identitymodel.logging.8.16.0.nupkg.sha512",
@@ -103,15 +103,5 @@
     "C:\\Users\\alfre\\.nuget\\packages\\amiasea.tannin.contract.core\\1.0.0\\amiasea.tannin.contract.core.1.0.0.nupkg.sha512",
     "C:\\Users\\alfre\\.nuget\\packages\\amiasea.tannin.data.common\\1.0.0\\amiasea.tannin.data.common.1.0.0.nupkg.sha512"
   ],
-  "logs": [
-    {
-      "code": "NU1900",
-      "level": "Warning",
-      "message": "Error occurred while getting package vulnerability data: Unable to load the service index for source https://amiasea-548890973033.d.codeartifact.us-east-1.amazonaws.com/nuget/orchard/v3/index.json.",
-      "projectPath": "C:\\repos\\amiasea-tannin\\operation\\core\\src\\Amiasea.Tannin.Operation.Core\\Amiasea.Tannin.Operation.Core.csproj",
-      "warningLevel": 1,
-      "filePath": "C:\\repos\\amiasea-tannin\\operation\\core\\src\\Amiasea.Tannin.Operation.Core\\Amiasea.Tannin.Operation.Core.csproj",
-      "targetGraphs": []
-    }
-  ]
+  "logs": []
 }

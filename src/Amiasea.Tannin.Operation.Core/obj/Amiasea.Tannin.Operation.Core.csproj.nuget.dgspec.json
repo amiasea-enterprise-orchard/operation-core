@@ -860,9 +860,9 @@
               "target": "Package",
               "version": "[11.0.0, )"
             },
-            "WolverineFx": {
+            "Microsoft.Extensions.Options.ConfigurationExtensions": {
               "target": "Package",
-              "version": "[6.64.2, )"
+              "version": "[11.0.0, )"
             }
           },
           "imports": [
@@ -1278,6 +1278,10 @@
             "Riok.Mapperly": {
               "target": "Package",
               "version": "[4.3.1, )"
+            },
+            "WolverineFx": {
+              "target": "Package",
+              "version": "[6.64.2, )"
             }
           },
           "imports": [
